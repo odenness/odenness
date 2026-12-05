@@ -14,7 +14,7 @@ I design and build business systems on **Dynamics 365** and the **Power Platform
 </td>
 <td width="40%" align="center" valign="middle">
 
-<img src="./assets/spooks.svg" width="260" alt="Pixel-art portrait of Spooks, a black cocker spaniel"/>
+<img src="./assets/spooks-v2.png" width="260" alt="Pixel-art portrait of Spooks, a black cocker spaniel"/>
 
 </td>
 </tr>
