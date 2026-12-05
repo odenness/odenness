@@ -47,6 +47,14 @@ I design and build business systems on **Dynamics 365** and the **Power Platform
 
 <h3>📌 Things I've built</h3>
 
+**[ctxl](https://github.com/odenness/ctxl)**<br/>
+A context-window meter for the Claude Code status line. It shows how full the context is, colour-coded before auto-compact, plus 5-hour plan usage and an optional session cost in £.<br/>
+<sub>Bash · jq · Claude Code</sub>
+
+**[mandelbulb](https://github.com/odenness/mandelbulb)**<br/>
+A real-time 3D Mandelbulb fractal, raymarched in a GLSL shader, with live controls for shape, colour and quality.<br/>
+<sub>Three.js · WebGL · GLSL</sub>
+
 **[oden-prefixsuffix-pcf](https://github.com/odenness/oden-prefixsuffix-pcf)**<br/>
 A PCF control that shows a prefix or suffix on a model-driven app field, such as units or currency, without changing the stored value.<br/>
 <sub>TypeScript · Power Apps Component Framework</sub>
