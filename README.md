@@ -9,8 +9,6 @@ Edinburgh 🏴󠁧󠁢󠁳󠁣󠁴󠁿
 
 I design and build business systems on **Dynamics 365** and the **Power Platform**, and I lead on putting **AI** into real workflows.
 
-<a href="https://www.linkedin.com/in/YOUR-LINKEDIN/"><img src="https://img.shields.io/badge/LinkedIn-Oliver%20Denness-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-
 </td>
 <td width="50%" align="center" valign="middle">
 
