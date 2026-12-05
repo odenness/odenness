@@ -4,7 +4,7 @@
 
 <h2>Hi, I'm Oliver 👋</h2>
 
-**Senior Functional Consultant & Solution Architect**<br/>
+**Solution Architect**<br/>
 Edinburgh 🏴󠁧󠁢󠁳󠁣󠁴󠁿
 
 I design and build business systems on **Dynamics 365** and the **Power Platform**, and I lead on putting **AI** into real workflows.
