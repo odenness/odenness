@@ -24,19 +24,19 @@ I design and build business systems on **Dynamics 365** and the **Power Platform
 
 <p>
 <b>Business apps</b>&nbsp;
-<img src="https://img.shields.io/badge/Dynamics%20365-002050?style=flat&logo=dynamics365&logoColor=white"/>
-<img src="https://img.shields.io/badge/Power%20Apps-742774?style=flat&logo=powerapps&logoColor=white"/>
-<img src="https://img.shields.io/badge/Power%20Automate-0066FF?style=flat&logo=powerautomate&logoColor=white"/>
-<img src="https://img.shields.io/badge/Power%20BI-F2C811?style=flat&logo=powerbi&logoColor=black"/>
-<img src="https://img.shields.io/badge/Power%20Pages-1A6B5F?style=flat"/>
-<img src="https://img.shields.io/badge/Dataverse-088142?style=flat"/>
+<img src="./assets/badges/dynamics-365.svg" alt="Dynamics 365"/>
+<img src="./assets/badges/power-apps.svg" alt="Power Apps"/>
+<img src="./assets/badges/power-automate.svg" alt="Power Automate"/>
+<img src="./assets/badges/power-bi.svg" alt="Power BI"/>
+<img src="./assets/badges/power-pages.svg" alt="Power Pages"/>
+<img src="./assets/badges/dataverse.svg" alt="Dataverse"/>
 </p>
 <p>
 <b>AI &amp; cloud</b>&nbsp;
-<img src="https://img.shields.io/badge/Copilot%20Studio-0078D4?style=flat&logo=microsoft&logoColor=white"/>
-<img src="https://img.shields.io/badge/Azure%20OpenAI-0078D4?style=flat&logo=microsoftazure&logoColor=white"/>
-<img src="https://img.shields.io/badge/Azure-0078D4?style=flat&logo=microsoftazure&logoColor=white"/>
-<img src="https://img.shields.io/badge/Microsoft%20365-D83B01?style=flat&logo=microsoft&logoColor=white"/>
+<img src="./assets/badges/copilot-studio.svg" alt="Copilot Studio"/>
+<img src="./assets/badges/azure-openai.svg" alt="Azure OpenAI"/>
+<img src="./assets/badges/azure.svg" alt="Azure"/>
+<img src="./assets/badges/microsoft-365.svg" alt="Microsoft 365"/>
 <img src="https://img.shields.io/badge/Anthropic-D97757?style=flat&logo=anthropic&logoColor=white" alt="Anthropic"/>
 <img src="./assets/badges/bedrock.svg" alt="AWS Bedrock"/>
 <img src="./assets/badges/openai.svg" alt="OpenAI"/>
@@ -48,7 +48,7 @@ I design and build business systems on **Dynamics 365** and the **Power Platform
 <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black"/>
 <img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white"/>
 <img src="https://img.shields.io/badge/Rust-000000?style=flat&logo=rust&logoColor=white" alt="Rust"/>
-<img src="https://img.shields.io/badge/PCF-742774?style=flat"/>
+<img src="./assets/badges/pcf.svg" alt="PCF"/>
 <img src="https://img.shields.io/badge/C%23-512BD4?style=flat&logo=dotnet&logoColor=white"/>
 </p>
 

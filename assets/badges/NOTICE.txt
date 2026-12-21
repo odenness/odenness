@@ -1,4 +1,18 @@
-The Bedrock, OpenAI and Grok icon paths are from Lobe Icons.
+Microsoft product icons
+
+The Dynamics 365, Power Apps, Power Automate, Power BI, Power Pages, Dataverse,
+Copilot Studio and Microsoft 365 badges use Microsoft icons distributed by
+https://github.com/DamoBird365/microsoft-cloud-icons/tree/master/icons
+PCF uses the Power Apps icon for the Power Apps component framework.
+
+The Azure OpenAI badge uses Microsoft's Azure OpenAI service icon from
+https://msicons.com/azure-openai
+
+The product names and logos belong to their respective owners.
+
+Lobe Icons
+
+The Azure, Bedrock, OpenAI and Grok icon paths are from Lobe Icons.
 https://github.com/lobehub/lobe-icons/tree/master/packages/static-svg/icons
 
 MIT License
