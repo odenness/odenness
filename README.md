@@ -37,6 +37,10 @@ I design and build business systems on **Dynamics 365** and the **Power Platform
 <img src="https://img.shields.io/badge/Azure%20OpenAI-0078D4?style=flat&logo=microsoftazure&logoColor=white"/>
 <img src="https://img.shields.io/badge/Azure-0078D4?style=flat&logo=microsoftazure&logoColor=white"/>
 <img src="https://img.shields.io/badge/Microsoft%20365-D83B01?style=flat&logo=microsoft&logoColor=white"/>
+<img src="https://img.shields.io/badge/Anthropic-D97757?style=flat&logo=anthropic&logoColor=white" alt="Anthropic"/>
+<img src="https://img.shields.io/badge/AWS%20Bedrock-232F3E?style=flat" alt="AWS Bedrock"/>
+<img src="https://img.shields.io/badge/OpenAI-10A37F?style=flat" alt="OpenAI"/>
+<img src="https://img.shields.io/badge/Grok-000000?style=flat" alt="Grok"/>
 </p>
 <p>
 <b>Code</b>&nbsp;
