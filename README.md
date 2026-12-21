@@ -34,6 +34,7 @@ I design and build business systems on **Dynamics 365** and the **Power Platform
 <p>
 <b>AI &amp; cloud</b>&nbsp;
 <img src="./assets/badges/copilot-studio.svg" alt="Copilot Studio"/>
+<img src="https://img.shields.io/badge/GitHub%20Copilot-24292F?style=flat&logo=githubcopilot&logoColor=white" alt="GitHub Copilot"/>
 <img src="./assets/badges/azure-openai.svg" alt="Azure OpenAI"/>
 <img src="./assets/badges/azure.svg" alt="Azure"/>
 <img src="./assets/badges/microsoft-365.svg" alt="Microsoft 365"/>
