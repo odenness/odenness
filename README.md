@@ -1,6 +1,4 @@
-<img align="right" src="./assets/spooks.gif" width="22%" alt="Spooks, my pixel-art cocker spaniel, wagging his tail" />
-
-# Hi, I'm Oliver 👋
+# <img align="right" src="./assets/spooks.gif" width="20%" alt="Spooks, my pixel-art cocker spaniel, wagging his tail" /> Hi, I'm Oliver 👋
 
 **Solution Architect** &nbsp;·&nbsp; Edinburgh, Scotland
 
@@ -11,10 +9,10 @@ I design and build business systems on **Dynamics 365** and the **Power Platform
 ## Things I've built
 
 <p align="center">
-  <a href="https://github.com/odenness/ctxl"><img src="./assets/card-ctxl.svg" width="392" alt="ctxl – Claude Code status line showing context usage, five-hour plan usage and session cost in pounds" /></a>
-  <a href="https://github.com/odenness/mandelbulb"><img src="./assets/card-mandelbulb.svg" width="392" alt="mandelbulb – a real-time 3D fractal with live shape and colour controls" /></a>
-  <a href="https://github.com/odenness/oden-prefixsuffix-pcf"><img src="./assets/card-pcf.svg" width="392" alt="oden-prefixsuffix-pcf – a Power Apps control that displays prefixes and suffixes without changing field data" /></a>
-  <a href="https://github.com/odenness/audio-visualizer"><img src="./assets/card-audio.svg" width="392" alt="audio-visualizer – a browser visualiser that reacts to sound in real time" /></a>
+  <a href="https://github.com/odenness/ctxl"><img src="./assets/card-ctxl.svg?v=2" width="392" alt="ctxl – Claude Code status line showing context usage, five-hour plan usage and session cost in pounds" /></a>
+  <a href="https://github.com/odenness/mandelbulb"><img src="./assets/card-mandelbulb.svg?v=2" width="392" alt="mandelbulb – a real-time 3D fractal with live shape and colour controls" /></a>
+  <a href="https://github.com/odenness/oden-prefixsuffix-pcf"><img src="./assets/card-pcf.svg?v=2" width="392" alt="oden-prefixsuffix-pcf – a Power Apps control that displays prefixes and suffixes without changing field data" /></a>
+  <a href="https://github.com/odenness/audio-visualizer"><img src="./assets/card-audio.svg?v=2" width="392" alt="audio-visualizer – a browser visualiser that reacts to sound in real time" /></a>
 </p>
 
 ## What I work with
