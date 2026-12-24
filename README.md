@@ -1,67 +1,57 @@
-<table>
-<tr>
-<td width="60%" valign="middle">
+<img align="right" src="./assets/spooks.gif" width="22%" alt="Spooks, my pixel-art cocker spaniel, wagging his tail" />
 
-<h2>Hi, I'm Oliver 👋</h2>
+# Hi, I'm Oliver 👋
 
-**Solution Architect**<br/>
-Edinburgh 🏴󠁧󠁢󠁳󠁣󠁴󠁿
+**Solution Architect** &nbsp;·&nbsp; Edinburgh, Scotland
 
 I design and build business systems on **Dynamics 365** and the **Power Platform**, and I lead on putting **AI** into real workflows.
 
 <sub>Supervised by Spooks 🐾</sub>
 
-</td>
-<td width="40%" align="center" valign="middle">
+## Things I've built
 
-<img src="./assets/spooks.gif" width="260" alt="Animated pixel-art Spooks, a black and white cocker spaniel, wagging his tail"/>
-
-</td>
-</tr>
-</table>
-
-### 🧰 What I work with
-
-<p>
-<b>Business apps</b>&nbsp;
-<img src="./assets/badges/dynamics-365.svg" alt="Dynamics 365"/>
-<img src="./assets/badges/power-apps.svg" alt="Power Apps"/>
-<img src="./assets/badges/power-automate.svg" alt="Power Automate"/>
-<img src="./assets/badges/power-bi.svg" alt="Power BI"/>
-<img src="./assets/badges/power-pages.svg" alt="Power Pages"/>
-<img src="./assets/badges/dataverse.svg" alt="Dataverse"/>
-</p>
-<p>
-<b>AI &amp; cloud</b>&nbsp;
-<img src="./assets/badges/copilot-studio.svg" alt="Copilot Studio"/>
-<img src="https://img.shields.io/badge/GitHub%20Copilot-24292F?style=flat&logo=githubcopilot&logoColor=white" alt="GitHub Copilot"/>
-<img src="./assets/badges/azure-openai.svg" alt="Azure OpenAI"/>
-<img src="./assets/badges/azure.svg" alt="Azure"/>
-<img src="./assets/badges/microsoft-365.svg" alt="Microsoft 365"/>
-<img src="https://img.shields.io/badge/Anthropic-D97757?style=flat&logo=anthropic&logoColor=white" alt="Anthropic"/>
-<img src="./assets/badges/bedrock.svg" alt="AWS Bedrock"/>
-<img src="./assets/badges/openai.svg" alt="OpenAI"/>
-<img src="./assets/badges/grok.svg" alt="Grok"/>
-</p>
-<p>
-<b>Code</b>&nbsp;
-<img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white"/>
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black"/>
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white"/>
-<img src="https://img.shields.io/badge/Rust-000000?style=flat&logo=rust&logoColor=white" alt="Rust"/>
-<img src="./assets/badges/pcf.svg" alt="PCF"/>
-<img src="https://img.shields.io/badge/C%23-512BD4?style=flat&logo=dotnet&logoColor=white"/>
+<p align="center">
+  <a href="https://github.com/odenness/ctxl"><img src="./assets/card-ctxl.svg" width="392" alt="ctxl – Claude Code status line showing context usage, five-hour plan usage and session cost in pounds" /></a>
+  <a href="https://github.com/odenness/mandelbulb"><img src="./assets/card-mandelbulb.svg" width="392" alt="mandelbulb – a real-time 3D fractal with live shape and colour controls" /></a>
+  <a href="https://github.com/odenness/oden-prefixsuffix-pcf"><img src="./assets/card-pcf.svg" width="392" alt="oden-prefixsuffix-pcf – a Power Apps control that displays prefixes and suffixes without changing field data" /></a>
+  <a href="https://github.com/odenness/audio-visualizer"><img src="./assets/card-audio.svg" width="392" alt="audio-visualizer – a browser visualiser that reacts to sound in real time" /></a>
 </p>
 
-### 📌 Things I've built
+## What I work with
 
-<table>
-<tr>
-<td width="50%"><a href="https://github.com/odenness/ctxl"><img src="./assets/card-ctxl.svg" width="100%" alt="ctxl: a context-window meter for the Claude Code status line"/></a></td>
-<td width="50%"><a href="https://github.com/odenness/mandelbulb"><img src="./assets/card-mandelbulb.svg" width="100%" alt="mandelbulb: a real-time raymarched 3D fractal"/></a></td>
-</tr>
-<tr>
-<td width="50%"><a href="https://github.com/odenness/oden-prefixsuffix-pcf"><img src="./assets/card-pcf.svg" width="100%" alt="oden-prefixsuffix-pcf: a Power Apps prefix and suffix field control"/></a></td>
-<td width="50%"><a href="https://github.com/odenness/audio-visualizer"><img src="./assets/card-audio.svg" width="100%" alt="audio-visualizer: a real-time browser audio visualiser"/></a></td>
-</tr>
-</table>
+<p>
+  <strong>Business apps</strong><br />
+  <img src="./assets/badges/dynamics-365.svg" alt="Dynamics 365" />
+  <img src="./assets/badges/power-apps.svg" alt="Power Apps" />
+  <img src="./assets/badges/power-automate.svg" alt="Power Automate" />
+  <img src="./assets/badges/power-bi.svg" alt="Power BI" />
+  <img src="./assets/badges/power-pages.svg" alt="Power Pages" />
+  <img src="./assets/badges/dataverse.svg" alt="Dataverse" />
+</p>
+
+<p>
+  <strong>AI tools and models</strong><br />
+  <img src="./assets/badges/copilot-studio.svg" alt="Copilot Studio" />
+  <img src="https://img.shields.io/badge/GitHub%20Copilot-24292F?style=flat&amp;logo=githubcopilot&amp;logoColor=white" alt="GitHub Copilot" />
+  <img src="https://img.shields.io/badge/Anthropic-D97757?style=flat&amp;logo=anthropic&amp;logoColor=white" alt="Anthropic" />
+  <img src="./assets/badges/openai.svg" alt="OpenAI" />
+  <img src="./assets/badges/grok.svg" alt="Grok" />
+</p>
+
+<p>
+  <strong>Cloud services</strong><br />
+  <img src="./assets/badges/azure.svg" alt="Azure" />
+  <img src="./assets/badges/azure-openai.svg" alt="Azure OpenAI" />
+  <img src="./assets/badges/bedrock.svg" alt="AWS Bedrock" />
+  <img src="./assets/badges/microsoft-365.svg" alt="Microsoft 365" />
+</p>
+
+<p>
+  <strong>Languages and frameworks</strong><br />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat&amp;logo=typescript&amp;logoColor=white" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&amp;logo=javascript&amp;logoColor=black" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat&amp;logo=python&amp;logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/Rust-000000?style=flat&amp;logo=rust&amp;logoColor=white" alt="Rust" />
+  <img src="https://img.shields.io/badge/C%23-512BD4?style=flat&amp;logo=dotnet&amp;logoColor=white" alt="C#" />
+  <img src="./assets/badges/pcf.svg" alt="PCF" />
+</p>

@@ -1,8 +1,26 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 460 300" width="460" height="300">
-<defs><clipPath id="r"><rect x="1" y="1" width="458" height="298" rx="14"/></clipPath>
-<linearGradient id="fade" x1="0" y1="0" x2="0" y2="1"><stop offset=".6" stop-color="#0d1117" stop-opacity="0"/><stop offset="1" stop-color="#0d1117" stop-opacity=".9"/></linearGradient></defs>
-<g clip-path="url(#r)"><rect width="460" height="300" fill="#0d1117"/>
-<g><rect width="460" height="180" fill="#161b22"/>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="-10 -10 480 376" width="480" height="376" role="img" aria-labelledby="title desc">
+  <title id="title">ctxl</title>
+  <desc id="desc">Track Claude Code’s context window, five-hour usage and session cost in £. Bash  ·  jq  ·  Claude Code</desc>
+  <style>
+    .panel { fill: #111820 }
+    .border { stroke: #343e4a }
+    .heading { fill: #f0f6fc }
+    .copy { fill: #c0cad5 }
+    .accent { color: #56d481 }
+    @media (prefers-color-scheme: light) {
+      .panel { fill: #ffffff }
+      .border { stroke: #cbd3dc }
+      .heading { fill: #1f2328 }
+      .copy { fill: #424d59 }
+      .accent { color: #126632 }
+    }
+  </style>
+  <defs>
+    <clipPath id="r"><rect x="1" y="1" width="458" height="354" rx="16"/></clipPath>
+  </defs>
+  <g clip-path="url(#r)">
+    <rect class="panel" width="460" height="356"/>
+    <g><rect width="460" height="180" fill="#161b22"/>
 <rect width="460" height="30" fill="#21262d"/><circle cx="18" cy="15" r="5.5" fill="#ff5f57"/><circle cx="36" cy="15" r="5.5" fill="#febc2e"/><circle cx="54" cy="15" r="5.5" fill="#28c840"/>
 <text x="230.0" y="19" text-anchor="middle" font-size="11.5" fill="#8b949e" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">claude — ~/project</text>
 <text x="22" y="62" font-size="13" fill="#8b949e" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">&gt; refactor the auth module</text>
@@ -11,9 +29,19 @@
 <text x="22" y="125" font-size="13" fill="#3fb950" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">ctx</text><rect x="78" y="112" width="9" height="16" fill="#3fb950"/><rect x="89" y="112" width="9" height="16" fill="#3fb950"/><rect x="100" y="112" width="9" height="16" fill="#3fb950"/><rect x="111" y="112" width="9" height="16" fill="#3fb950"/><rect x="122" y="112" width="9" height="16" fill="#30363d"/><rect x="133" y="112" width="9" height="16" fill="#30363d"/><rect x="144" y="112" width="9" height="16" fill="#30363d"/><rect x="155" y="112" width="9" height="16" fill="#30363d"/><rect x="166" y="112" width="9" height="16" fill="#30363d"/><rect x="177" y="112" width="9" height="16" fill="#30363d"/>
 <text x="194" y="125" font-size="13" fill="#3fb950" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">42% <tspan fill="#8b949e">84k/200k</tspan></text>
 <text x="438" y="125" text-anchor="end" font-size="13" fill="#c9d1d9" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">£0.95  <tspan fill="#39c5cf">◔ 32%</tspan> <tspan fill="#8b949e">↻2h14m</tspan></text>
-<text x="22" y="160" font-size="11.5" fill="#6e7681" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">green → yellow 60% → red ⚠ 80%, before auto-compact</text></g><rect y="180" width="460" height="3" fill="#3fb950"/>
-<text x="24" y="210" font-size="19" font-weight="700" fill="#f0f6fc" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">ctxl</text>
-<text x="436" y="210" text-anchor="end" font-size="13" fill="#3fb950" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">View repo →</text>
-<text x="24" y="230" font-size="13.5" fill="#9aa4af" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">A context-window meter for the Claude Code status line,</text><text x="24" y="248" font-size="13.5" fill="#9aa4af" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">with 5-hour plan usage and session cost in £.</text><rect x="24" y="262" width="46" height="22" rx="11" fill="#3fb950" fill-opacity=".14"/><text x="47.0" y="277" text-anchor="middle" font-size="11.5" fill="#3fb950" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-weight="600">Bash</text><rect x="78" y="262" width="32" height="22" rx="11" fill="#3fb950" fill-opacity=".14"/><text x="94.0" y="277" text-anchor="middle" font-size="11.5" fill="#3fb950" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-weight="600">jq</text><rect x="118" y="262" width="95" height="22" rx="11" fill="#3fb950" fill-opacity=".14"/><text x="165.5" y="277" text-anchor="middle" font-size="11.5" fill="#3fb950" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-weight="600">Claude Code</text></g>
-<rect x="1" y="1" width="458" height="298" rx="14" fill="none" stroke="#30363d" stroke-width="1.5"/>
+<text x="22" y="160" font-size="11.5" fill="#6e7681" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">green → yellow 60% → red ⚠ 80%, before auto-compact</text></g>
+    <rect y="180" width="460" height="2" fill="#56d481"/>
+  </g>
+  <g font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">
+    <text class="heading" x="28" y="227" font-size="25" font-weight="700">ctxl</text>
+    <g class="copy" font-size="19">
+      <text x="28" y="263">Track Claude Code’s context window,</text>
+      <text x="28" y="289">five-hour usage and session cost in £.</text>
+    </g>
+    <g class="accent">
+      <path d="M412 225l17-17m-15 0h15v15" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="28" y="330" fill="currentColor" font-size="16" font-weight="600" xml:space="preserve">Bash  ·  jq  ·  Claude Code</text>
+    </g>
+  </g>
+  <rect class="border" x="1" y="1" width="458" height="354" rx="16" fill="none" stroke-width="1.5"/>
 </svg>
