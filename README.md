@@ -53,3 +53,10 @@ I design and build business systems on **Dynamics 365** and the **Power Platform
   <img src="https://img.shields.io/badge/C%23-512BD4?style=flat&amp;logo=dotnet&amp;logoColor=white" alt="C#" />
   <img src="./assets/badges/pcf.svg" alt="PCF" />
 </p>
+
+<p align="center">
+  <picture>
+    <source media="(max-width: 620px)" srcset="./assets/github-stats-mobile.svg" />
+    <img src="./assets/github-stats.svg" width="792" alt="GitHub Stats for odenness — public repositories, contributions, stars, commits, followers and line changes" />
+  </picture>
+</p>

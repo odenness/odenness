@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="792" height="148" viewBox="0 0 792 148" role="img" aria-labelledby="title desc">
+  <title id="title">GitHub Stats</title>
+  <desc id="desc">8 public repos, 5 repos with my commits, 3 stars, 60 commits, 0 followers. 18,366 net lines, 23,534 added and 5,168 deleted, excluding merges.</desc>
+  <rect x=".5" y=".5" width="791" height="147" rx="12" fill="#0d1117" stroke="#30363d"/>
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="18" font-weight="600" fill="#accdf4">
+    <text x="24" y="32" fill="#e6edf3" font-weight="700">GitHub Stats</text>
+    <path d="M167 26H768" stroke="#586574" stroke-width="1.5"/>
+    <text x="24" y="62" fill="#f0b589">Repos:</text>
+    <path d="M101 60H245" stroke="#465465" stroke-width="2.4" stroke-dasharray=".1 9" stroke-linecap="round"/>
+    <text x="267" y="62" text-anchor="end">8</text>
+    <text x="454" y="62" text-anchor="end" fill="#9daab9">(<tspan fill="#f0b589">Contributed:</tspan><tspan dx=".6em" fill="#accdf4">5</tspan>)</text>
+    <text x="24" y="92" fill="#f0b589">Commits:</text>
+    <path d="M123 90H421" stroke="#465465" stroke-width="2.4" stroke-dasharray=".1 9" stroke-linecap="round"/>
+    <text x="454" y="92" text-anchor="end">60</text>
+    <path d="M472 48V65M472 78V95" stroke="#798697" stroke-width="2"/>
+    <text x="490" y="62" fill="#f0b589">Stars:</text>
+    <path d="M567 60H746" stroke="#465465" stroke-width="2.4" stroke-dasharray=".1 9" stroke-linecap="round"/>
+    <text x="768" y="62" text-anchor="end">3</text>
+    <text x="490" y="92" fill="#f0b589">Followers:</text>
+    <path d="M611 90H746" stroke="#465465" stroke-width="2.4" stroke-dasharray=".1 9" stroke-linecap="round"/>
+    <text x="768" y="92" text-anchor="end">0</text>
+    <text x="24" y="122" fill="#f0b589">Lines of Code on GitHub:</text>
+    <path d="M299 120H377" stroke="#465465" stroke-width="2.4" stroke-dasharray=".1 9" stroke-linecap="round"/>
+    <text x="454" y="122" text-anchor="end">18,366</text>
+    <text x="768" y="122" fill="#9daab9" text-anchor="end">(<tspan fill="#63d889">23,534++</tspan>, <tspan fill="#ff8585">5,168--</tspan>)</text>
+  </g>
+</svg>
