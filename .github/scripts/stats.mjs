@@ -88,15 +88,16 @@ function render(stats, compact) {
   const [w, h, pad, size] = compact ? [360, 218, 16, 14] : [792, 148, 24, 18]
   const edge = w - pad
   const split = 472
+  const heading = 'GitHub Stats (Public)'
   const glyph = size * 0.61
   const desc = `${repos} public repos, ${contributed} repos with my commits, ${stars} stars, ${commits} commits, ${followers} followers. ${net} net lines, ${added} added and ${removed} deleted, excluding merges.`
   const parts = [`<svg xmlns="http://www.w3.org/2000/svg" width="${w}" height="${h}" viewBox="0 0 ${w} ${h}" role="img" aria-labelledby="title desc">
-  <title id="title">GitHub Stats</title>
+  <title id="title">${heading}</title>
   <desc id="desc">${desc}</desc>
   <rect x=".5" y=".5" width="${w - 1}" height="${h - 1}" rx="12" fill="#0d1117" stroke="#30363d"/>
   <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="${size}" font-weight="600" fill="#accdf4">
-    <text x="${pad}" y="32" fill="#e6edf3" font-weight="700">GitHub Stats</text>
-    <path d="M${pad + Math.ceil(13 * glyph)} 26H${edge}" stroke="#586574" stroke-width="1.5"/>`]
+    <text x="${pad}" y="32" fill="#e6edf3" font-weight="700">${heading}</text>
+    <path d="M${pad + Math.ceil((heading.length + 1) * glyph)} 26H${edge}" stroke="#586574" stroke-width="1.5"/>`]
 
   function row(y, x, end, label, value) {
     const start = Math.round(x + (label.length + 2) * glyph)

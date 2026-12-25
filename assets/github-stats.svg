@@ -1,10 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="792" height="148" viewBox="0 0 792 148" role="img" aria-labelledby="title desc">
-  <title id="title">GitHub Stats</title>
+  <title id="title">GitHub Stats (Public)</title>
   <desc id="desc">8 public repos, 5 repos with my commits, 3 stars, 60 commits, 0 followers. 18,590 net lines, 23,758 added and 5,168 deleted, excluding merges.</desc>
   <rect x=".5" y=".5" width="791" height="147" rx="12" fill="#0d1117" stroke="#30363d"/>
   <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="18" font-weight="600" fill="#accdf4">
-    <text x="24" y="32" fill="#e6edf3" font-weight="700">GitHub Stats</text>
-    <path d="M167 26H768" stroke="#586574" stroke-width="1.5"/>
+    <text x="24" y="32" fill="#e6edf3" font-weight="700">GitHub Stats (Public)</text>
+    <path d="M266 26H768" stroke="#586574" stroke-width="1.5"/>
     <text x="24" y="62" fill="#f0b589">Repos:</text>
     <path d="M101 60H245" stroke="#465465" stroke-width="2.4" stroke-dasharray=".1 9" stroke-linecap="round"/>
     <text x="267" y="62" text-anchor="end">8</text>
