@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="792" height="148" viewBox="0 0 792 148" role="img" aria-labelledby="title desc">
   <title id="title">GitHub Stats (Public)</title>
-  <desc id="desc">10 public repos, 9 repos with my commits, 3 stars, 91 commits, 0 followers. 51,511 net lines, 58,319 added and 6,808 deleted, excluding merges.</desc>
+  <desc id="desc">10 public repos, 9 repos with my commits, 3 stars, 91 commits, 1 followers. 51,511 net lines, 58,319 added and 6,808 deleted, excluding merges.</desc>
   <rect x=".5" y=".5" width="791" height="147" rx="12" fill="#0d1117" stroke="#30363d"/>
   <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="18" font-weight="600" fill="#accdf4">
     <text x="24" y="32" fill="#e6edf3" font-weight="700">GitHub Stats (Public)</text>
@@ -18,7 +18,7 @@
     <text x="768" y="62" text-anchor="end">3</text>
     <text x="490" y="92" fill="#f0b589">Followers:</text>
     <path d="M611 90H746" stroke="#465465" stroke-width="2.4" stroke-dasharray=".1 9" stroke-linecap="round"/>
-    <text x="768" y="92" text-anchor="end">0</text>
+    <text x="768" y="92" text-anchor="end">1</text>
     <text x="24" y="122" fill="#f0b589">Lines of Code on GitHub:</text>
     <path d="M299 120H377" stroke="#465465" stroke-width="2.4" stroke-dasharray=".1 9" stroke-linecap="round"/>
     <text x="454" y="122" text-anchor="end">51,511</text>
